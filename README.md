@@ -1,59 +1,60 @@
-# Backend API Projects (C# + Python)
+# Backend API Projects (C# e Python)
 
-Este repositÛrio contÈm dois projetos de APIs REST desenvolvidos para fins de estudo e portfÛlio:
+Conjunto de APIs REST desenvolvidas para gerenciamento de produtos, utilizando diferentes stacks backend para demonstrar dom√≠nio em m√∫ltiplas tecnologias.
 
-- API em C# (.NET)
-- API em Python (FastAPI)
+## Tecnologias
 
-Ambos os projetos possuem operaÁıes CRUD e seguem boas pr·ticas de desenvolvimento backend.
+### C# API
 
----
+* C#
+* ASP.NET Core Web API
+* Entity Framework Core
+* Swagger
 
-# Objetivo
+### Python API
 
-Demonstrar conhecimento em desenvolvimento de APIs REST, incluindo:
+* Python 3
+* FastAPI
+* SQLAlchemy
+* SQLite
+* Uvicorn
 
-- CriaÁ„o de endpoints
-- OperaÁıes CRUD
-- EstruturaÁ„o de projeto backend
-- IntegraÁ„o com banco de dados (Python)
-- DocumentaÁ„o com Swagger
+## Arquitetura
 
----
+Ambos os projetos seguem uma estrutura organizada em camadas, separando responsabilidades entre:
 
-# Tecnologias Utilizadas
+* Controllers / Routes
+* Services (regras de neg√≥cio)
+* Camada de acesso a dados
 
-## C# API
-- .NET 6/7/8 (ou vers„o usada)
-- ASP.NET Core Web API
-- Entity Framework Core
-- Swagger
+## Funcionalidades
 
-## Python API
-- Python 3.x
-- FastAPI
-- SQLAlchemy
-- SQLite
-- Uvicorn
+* Cadastro de produtos
+* Listagem de produtos
+* Consulta por ID
+* Atualiza√ß√£o de dados
+* Remo√ß√£o de produtos
 
----
+## Documenta√ß√£o
 
-# Funcionalidades
+As APIs possuem documenta√ß√£o interativa via Swagger/OpenAPI.
 
-## Produtos (CRUD)
+## Como executar
 
-- Criar produto
-- Listar todos os produtos
-- Buscar produto por ID
-- Atualizar produto
-- Remover produto
-
----
-
-# Como executar os projetos
-
-## C# API
+### C# API
 
 ```bash
 dotnet restore
 dotnet run
+```
+
+### Python API
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+## Objetivo t√©cnico
+
+Demonstrar habilidades no desenvolvimento de APIs REST, organiza√ß√£o de c√≥digo backend, integra√ß√£o com banco de dados e utiliza√ß√£o de diferentes stacks de desenvolvimento.
